@@ -1,5 +1,7 @@
 **Mod Character Rebalancing 2** is a mod written in Lua for the game Don't Starve Together by Klei Entertainment. It attempts to bring community made steam workshop characters' strengths and weaknesses inline with each other.  
-MCR2 will not work if the original character mod from the respective author(s) isn't downloaded, installed and enabled.  
+
+**MCR2 will not work if the original character mod from the respective author(s) isn't downloaded, installed and enabled.**  
+
 The MCR2 license terms can be viewed [here (GPLv3)](https://github.com/DrSmugleaf/Mod-Character-Rebalancing-2/blob/master/LICENSE).
 
 ## Supported Characters
