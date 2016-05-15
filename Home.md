@@ -19,7 +19,8 @@ If you are the author of a mod and want yours ignored by Mod Character Rebalanci
 Download the latest version here:
 * https://github.com/DrSmugleaf/Mod-Character-Rebalancing-2/releases
 
-Move the folder containing the repository's code into your Don't Starve Together mods folder, located at "C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods".
-**# # For non-dedicated servers:** Activate the mod when creating/loading the world in the mods tab.  
+Move the folder containing the repository's code into your Don't Starve Together mods folder, located at "C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods".  
+
+**For non-dedicated servers:** Activate the mod when creating/loading the world in the mods tab.  
 **For dedicated servers:** Add this into the modoverrides.lua of each shard you are running, at "C:\Users\YOUR-USER\Documents\Klei\DoNotStarveTogether\DedicatedServer\Master":  
 `return {["FOLDER-NAME"] = {enabled = true},}`
