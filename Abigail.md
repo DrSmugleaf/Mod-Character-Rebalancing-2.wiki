@@ -1,4 +1,4 @@
-Abigail is a steam workshop character mod developed by Arcade and Silhh, found [here](http://steamcommunity.com/sharedfiles/filedetails/?id=647062183).  
+**Abigail** is a steam workshop character mod developed by Arcade and Silhh, found [here](http://steamcommunity.com/sharedfiles/filedetails/?id=647062183).  
 The latest version supported by MCR2 is 1.2.1.
 
 ## Index
