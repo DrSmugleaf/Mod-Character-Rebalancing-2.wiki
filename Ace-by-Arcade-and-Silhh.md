@@ -1,5 +1,4 @@
-# Ace
-Ace is a steam workshop character mod developed by Arcade and Silhh, found [here](http://steamcommunity.com/sharedfiles/filedetails/?id=388109833).  
+**Ace** is a steam workshop character mod developed by Arcade and Silhh, found [here](http://steamcommunity.com/sharedfiles/filedetails/?id=388109833).  
 The latest version supported by MCR2 is 1.1.16.
 
 ## Index
