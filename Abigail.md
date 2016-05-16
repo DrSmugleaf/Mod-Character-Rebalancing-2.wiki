@@ -11,8 +11,20 @@ The latest version supported by MCR2 is 1.2.1.
 * **Health**: 150
 * **Hunger**: 100
 * **Sanity**: 150
+* **Damage Absorption**: 0%
+* **Player Damage Absorption**: 0%
+* **Ignores Spoilage**: No.
+* **Strong Stomach**: No.
+* **Hunger Kill Rate**: 1x
 * **Hunger Rate**: 1x
+* **Dapperness**: 0
+* **Dapperness Multiplier**: 1x
+* **Negative Aura Multiplier**: 1.25x
+* **Night Drain Multiplier**: 1.25x
 * **Damage**: 1x
+* **Speed**: 1x
+* **Winter Insulation**: 0
+* **Summer Insulation**: 0
   
 ## Abilities
 None.
