@@ -13,8 +13,8 @@ The latest version supported by MCR2 is 1.2.1.
 * **Sanity**: 150
 * **Damage Absorption**: 0%
 * **Player Damage Absorption**: 0%
-* **Ignores Spoilage**: No.
-* **Strong Stomach**: No.
+* **Ignores Spoilage**: No
+* **Strong Stomach**: No
 * **Hunger Kill Rate**: 1x
 * **Hunger Rate**: 1x
 * **Dapperness**: 0
