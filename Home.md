@@ -5,14 +5,14 @@
 The MCR2 license terms can be viewed [here (GPLv3)](https://github.com/DrSmugleaf/Mod-Character-Rebalancing-2/blob/master/LICENSE).
 
 ## Supported Characters
-* Abigail, by Arcade/Silhh, version 1.2.1.
-* Ace, by Arcade/Silhh, version 1.1.16.
-* Luffy, by Arcade/Silhh, version 1.2.1.
-* Rin, by Arcade/Silhh, version 1.3.5.
-* Saber, by Arcade/Silhh, version 1.2.4.
-* Sakura, by Arcade/Silhh, version 1.3.9.
-* Tamamo, by Arcade/Silhh, version 1.3.5.
-* Zoro, by Arcade/Silhh, version 1.1.19.
+* [Abigail, by Arcade/Silhh, version 1.2.1](https://github.com/DrSmugleaf/Mod-Character-Rebalancing-2/wiki/Abigail)
+* [Ace, by Arcade/Silhh, version 1.1.16](https://github.com/DrSmugleaf/Mod-Character-Rebalancing-2/wiki/Ace)
+* Luffy, by Arcade/Silhh, version 1.2.1
+* Rin, by Arcade/Silhh, version 1.3.5
+* Saber, by Arcade/Silhh, version 1.2.4
+* Sakura, by Arcade/Silhh, version 1.3.9
+* Tamamo, by Arcade/Silhh, version 1.3.5
+* Zoro, by Arcade/Silhh, version 1.1.19
 
 ## Configuration Options
 Every character modification can be disabled through the mod's configuration options, defined in modinfo.lua.  
