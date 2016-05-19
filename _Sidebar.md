@@ -1,1 +1,0 @@
-![](http://i.imgur.com/y5xiHeF.png)
