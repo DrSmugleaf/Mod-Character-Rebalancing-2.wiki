@@ -26,6 +26,7 @@
 [Components](#components)  
 [Tags](#tags)  
 
+## Stats  
 
 #### Health
 Health defines the maximum amount of health the character has.  
