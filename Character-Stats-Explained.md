@@ -36,7 +36,41 @@
 [Components](#components)  
 [Tags](#tags)  
 
-## Stats  
+## Stats
+
+#### Area Damage Percent
+Area Damage Percent defines the amount of damage dealt over an area on hit.  
+It is defined in the game's combat component as areahitdamagepercent, and modified through inst.components.combat:SetAreaDamage(areahitrange, areahitdamagepercent).  
+This value is set in data/scripts/modtuning.lua as AREA_HIT_DAMAGE_PERCENT.  
+
+#### Area Hit Range
+Area Hit Range defines the area the area damage will be dealt in.  
+It is defined in the game's combat component as areahitrange, and modified through inst.components.combat:SetAreaDamage(areahitrange, areahitdamagepercent).  
+This value is set in data/scripts/modtuning.lua as AREA_HIT_RANGE.  
+
+#### Attack Period
+
+#### Attack Range
+
+#### Can Eat
+Can Eat defines the food types the character will attempt to eat but refuse after the animation.  
+It is defined in the game's eater component as caneat, and modified through inst.components.eater:SetDiet(caneat, preferseating).  
+This value is set in data/scripts/modtuning.lua as CAN_EAT.  
+
+#### Damage Absorption
+Damage Absorption defines the amount of damage mitigated from incoming damage not dealt by players.  
+It is defined in the game's health component as absorb, and modified through inst.components.health:SetAbsorptionAmount(amount).  
+This value is set in data/scripts/modtuning.lua as ABSORB.  
+
+#### Damage
+Damage defines the amount of damage the character deals, set as a multiplier.  
+It is defined in the game's combat component as damagemultiplier, and modified through inst.components.combat.damagemultiplier = amount.  
+This value is set in data/scripts/modtuning.lua as DAMAGE.  
+
+#### Dapperness Multiplier
+Dapperness Multiplier defines the multiplier applied to the character sanity's rate of change, regardless of it being positive or negative.  
+It is defined in the game's sanity component as dapperness_mult, and modified through inst.components.sanity.dapperness_mult = amount.  
+This value is set in data/scripts/modtuning.lua as DAPPERNESS_MULT.  
 
 #### Health
 Health defines the maximum amount of health the character has.  
@@ -52,11 +86,6 @@ This value is set in data/scripts/modtuning.lua as HUNGER.
 Sanity defines the maximum amount of sanity the character has. It decreases over time, in the darkness, near monsters and when using magic weapons among other things.  
 It is defined in the game's sanity component as max, and modified through inst.components.sanity:SetMax(amount).
 This value is set in data/scripts/modtuning.lua as SANITY.  
-
-#### Damage Absorption
-Damage Absorption defines the amount of damage mitigated from incoming damage not dealt by players.  
-It is defined in the game's health component as absorb, and modified through inst.components.health:SetAbsorptionAmount(amount).  
-This value is set in data/scripts/modtuning.lua as ABSORB.  
 
 #### Player Damage Absorption
 Player Damage Absorption defines the amount of damage mitigated from incoming damage dealt by players.  
