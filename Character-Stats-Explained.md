@@ -11,7 +11,7 @@
 [Dapperness Multiplier](#dapperness-multiplier)  
 [Dapperness](#dapperness)  
 [Default Damage](#default-damage)  
-[Fire Hurt Rate](#fire-hurt-rate)  
+[Fire Damage Scale](#fire-damage-scale)  
 [Ghost Drain Multiplier](#ghost-drain-multiplier)  
 [Health](#health)  
 [Hit Range](#hit-range)  
@@ -72,6 +72,26 @@ Dapperness Multiplier defines the multiplier applied to the character sanity's r
 It is defined in the game's sanity component as dapperness_mult, and modified through inst.components.sanity.dapperness_mult = amount.  
 This value is set in data/scripts/modtuning.lua as DAPPERNESS_MULT.  
 
+#### Dapperness
+Dapperness defines the amount of passive sanity regeneration/drain a character has.  
+It is defined in the game's sanity component as dapperness, and modified through inst.components.sanity.dapperness = amount.  
+This value is set in data/scripts/modtuning.lua as DAPPERNESS.  
+
+#### Default Damage
+Default Damage defines the amount of extra damage a character will deal with their bare fists, when not using any weapon.  
+It is defined in the game's combat component as defaultdamage, and modified through inst.components.combat.defaultdamage = amount.  
+This value is set in data/scripts/modtuning.lua as DEFAULT_DAMAGE.  
+
+#### Fire Damage Scale
+Fire Hurt Rate defines the multiplier applied to the fire damage you take.  
+It is defined in the game's health component as fire_damage_scale, and modified through inst.components.health.fire_damage_scale = amount.  
+This value is set in data/scripts/modtuning.lua as FIRE_DAMAGE_SCALE.  
+
+#### Ghost Drain Multiplier
+Ghost Drain Multiplier defines the multiplier applied to the sanity drain of the character caused by nearby ghosts.  
+It is defined in the game's sanity component as ghost_drain_mult, and modified through inst.components.sanity.ghost_drain_mult = amount.  
+This value is set in data/scripts/modtuning.lua as GHOST_DRAIN_MULT.
+
 #### Health
 Health defines the maximum amount of health the character has.  
 It is defined in the game's health component as maxhealth, and modified through inst.components.health:SetMaxHealth(amount).  
@@ -101,5 +121,3 @@ This value is set in data/scripts/modtuning.lua as IGNORES_SPOILAGE.
 Strong Stomach defines if a food item will decrease health or sanity from the player when eaten.  
 It is defined in the game's eater component as strongstomach, and modified through inst.components.eater.strongstomach = true/false.  
 This value is set in data/scripts/modtuning.lua as STRONG_STOMACH.  
-
-#### Hunger Hurt Rate
