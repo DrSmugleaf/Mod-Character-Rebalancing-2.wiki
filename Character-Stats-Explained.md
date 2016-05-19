@@ -4,17 +4,27 @@
 [Health](#health)  
 [Hunger](#hunger)  
 [Sanity](#sanity)  
+[Fire Damage Scale](#fire-damage-scale)
 [Damage Absorption](#damage-absorption)  
 [Player Damage Absorption](#player-damage-absorption)  
 [Ignores Spoilage](#ignores-spoilage)  
 [Strong Stomach](#strong-stomach)  
+[Can Eat](#can-eat)  
+[Prefers Eating](#prefers-eating)  
 [Hunger Hurt Rate](#hunger-hurt-rate)  
 [Hunger Rate](#hunger-rate)  
 [Dapperness](#dapperness)  
 [Dapperness Multiplier](#dapperness-multiplier)  
 [Negative Aura Multiplier](#negative-aura-multiplier)  
 [Night Drain Multiplier](#night-drain-multiplier)  
+[Ghost Drain Multiplier](#ghost-drain-multiplier)  
 [Damage](#damage)  
+[Attack Range](#attack-range)  
+[Hit Range](#hit-range)  
+[Area Hit Range](#area-damage)  
+[Area Damage Percent](#area-damage-percent)  
+[Default Damage](#default-damage)  
+[Attack Period](#attack-period)  
 [Speed](#speed)  
 [Maximum Temperature](#maximum-temperature)  
 [Minimum Temperature](#minimum-temperature)  
@@ -62,3 +72,5 @@ This value is set in data/scripts/modtuning.lua as IGNORES_SPOILAGE.
 Strong Stomach defines if a food item will decrease health or sanity from the player when eaten.  
 It is defined in the game's eater component as strongstomach, and modified through inst.components.eater.strongstomach = true/false.  
 This value is set in data/scripts/modtuning.lua as STRONG_STOMACH.  
+
+#### Hunger Hurt Rate
