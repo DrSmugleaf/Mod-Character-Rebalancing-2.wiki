@@ -16,10 +16,10 @@
 [Night Drain Multiplier](#night-drain-multiplier)  
 [Damage](#damage)  
 [Speed](#speed)  
-[Maximum Temperature](#maximum-temperature)
-[Minimum Temperature](#minimum-temperature)
-[Overheat Temperature](#overheat-temperature)
-[Temperature Hurt Rate]
+[Maximum Temperature](#maximum-temperature)  
+[Minimum Temperature](#minimum-temperature)  
+[Overheat Temperature](#overheat-temperature)  
+[Temperature Hurt Rate](#temperature-hurt-rate)  
 [Winter Insulation](#winter-insulation)  
 [Summer Insulation](#summer-insulation)  
 
