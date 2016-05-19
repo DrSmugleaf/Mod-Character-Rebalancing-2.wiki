@@ -4,7 +4,7 @@
 [Health](#health)  
 [Hunger](#hunger)  
 [Sanity](#sanity)  
-[Fire Damage Scale](#fire-damage-scale)
+[Fire Hurt Rate](#fire-hurt-rate)  
 [Damage Absorption](#damage-absorption)  
 [Player Damage Absorption](#player-damage-absorption)  
 [Ignores Spoilage](#ignores-spoilage)  
