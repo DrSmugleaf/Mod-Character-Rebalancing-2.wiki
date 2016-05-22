@@ -81,7 +81,6 @@ This value is set in data/scripts/modtuning.lua as HUNGER.
 **Can Eat** defines the food types the character will attempt to eat but refuse after the animation. Default is { FOODGROUP.OMNI }.  
 It is defined in the game's eater component as caneat, and modified through inst.components.eater:SetDiet(caneat, preferseating).  
 This value is set in data/scripts/modtuning.lua as CAN_EAT.  
-
 **Prefers Eating** defines the food types the character will be able to eat. Default is { FOODGROUP.OMNI }.  
 It is defined in the game's eater component as preferseating, and modified through inst.components.eater:SetDiet(caneat, preferseating).  
 This value is set in data/scripts/modtuning.lua as PREFERS_EATING.  
