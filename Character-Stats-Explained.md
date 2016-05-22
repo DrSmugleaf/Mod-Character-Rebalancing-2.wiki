@@ -79,14 +79,12 @@ It is defined in the game's hunger component as max, and modified through inst.c
 This value is set in data/scripts/modtuning.lua as HUNGER.  
 
 #### Diet
-The character diet is defined in 2 tables: caneat and preferseating.
-##### Can Eat
-Can Eat defines the food types the character will attempt to eat but refuse after the animation. Default is { FOODGROUP.OMNI }.  
+The character diet is defined in 2 tables: caneat and preferseating.  
+**Can Eat** defines the food types the character will attempt to eat but refuse after the animation. Default is { FOODGROUP.OMNI }.  
 It is defined in the game's eater component as caneat, and modified through inst.components.eater:SetDiet(caneat, preferseating).  
 This value is set in data/scripts/modtuning.lua as CAN_EAT.  
 
-##### Prefers Eating
-Prefers Eating defines the food types the character will be able to eat. Default is { FOODGROUP.OMNI }.  
+**Prefers Eating** defines the food types the character will be able to eat. Default is { FOODGROUP.OMNI }.  
 It is defined in the game's eater component as preferseating, and modified through inst.components.eater:SetDiet(caneat, preferseating).  
 This value is set in data/scripts/modtuning.lua as PREFERS_EATING.  
 
