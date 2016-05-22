@@ -31,7 +31,6 @@
 * [Default Damage](#default-damage)  
 
 **[Speed](#speed)**  
-* [Speed](#speed-1)  
 
 **[Temperature](#temperature)**  
 * [Maximum Temperature](#maximum-temperature)  
