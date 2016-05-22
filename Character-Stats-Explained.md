@@ -5,7 +5,7 @@
 [Health](#health-1)  
 [Damage Absorption](#damage-absorption)  
 [Player Damage Absorption](#player-damage-absorption)  
-[Fire Damage Scale](#fire-damage-scale)  
+[Fire Hurt Rate](#fire-hurt-rate)  
 
 **[Hunger](#hunger)**  
 [Hunger](#hunger-1)  
@@ -65,10 +65,10 @@ Player Damage Absorption defines the amount of damage mitigated from incoming da
 It is defined in the game's health component as playerabsorb, and modified through inst.components.health:SetAbsorptionAmountFromPlayer(amount).  
 This value is set in data/scripts/modtuning.lua as PLAYER_ABSORB.  
 
-#### Fire Damage Scale
+#### Fire Hurt Rate
 Fire Hurt Rate defines the multiplier applied to the fire damage you take.  
 It is defined in the game's health component as fire_damage_scale, and modified through inst.components.health.fire_damage_scale = amount.  
-This value is set in data/scripts/modtuning.lua as FIRE_DAMAGE_SCALE.  
+This value is set in data/scripts/modtuning.lua as FIRE_HURT_RATE.  
 
 ## Hunger
 
