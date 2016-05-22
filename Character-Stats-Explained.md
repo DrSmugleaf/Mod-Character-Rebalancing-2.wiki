@@ -2,45 +2,45 @@
 
 ## Index
 **[Health](#health)**  
-[Health](#health-1)  
-[Damage Absorption](#damage-absorption)  
-[Player Damage Absorption](#player-damage-absorption)  
-[Fire Hurt Rate](#fire-hurt-rate)  
+* [Health](#health-1)  
+* [Damage Absorption](#damage-absorption)  
+* [Player Damage Absorption](#player-damage-absorption)  
+* [Fire Hurt Rate](#fire-hurt-rate)  
 
 **[Hunger](#hunger)**  
-[Hunger](#hunger-1)  
-[Diet](#diet)  
-[Ignores Spoilage](#ignores-spoilage)  
-[Hunger Hurt Rate](#hunger-hurt-rate)  
-[Hunger Rate](#hunger-rate)  
-[Strong Stomach](#strong-stomach)  
+* [Hunger](#hunger-1)  
+* [Diet](#diet)  
+* [Ignores Spoilage](#ignores-spoilage)  
+* [Hunger Hurt Rate](#hunger-hurt-rate)  
+* [Hunger Rate](#hunger-rate)  
+* [Strong Stomach](#strong-stomach)  
 
 **[Sanity](#sanity)**  
-[Sanity](#sanity-1)  
-[Dapperness Multiplier](#dapperness-multiplier)  
-[Dapperness](#dapperness)  
-[Ghost Drain Multiplier](#ghost-drain-multiplier)  
-[Negative Aura Multiplier](#negative-aura-multiplier)  
-[Night Drain Multiplier](#night-drain-multiplier)  
+* [Sanity](#sanity-1)  
+* [Dapperness Multiplier](#dapperness-multiplier)  
+* [Dapperness](#dapperness)  
+* [Ghost Drain Multiplier](#ghost-drain-multiplier)  
+* [Negative Aura Multiplier](#negative-aura-multiplier)  
+* [Night Drain Multiplier](#night-drain-multiplier)  
 
 **[Damage](#damage)**  
-[Damage](#damage-1)  
-[Area Damage Percent](#area-damage-percent)  
-[Area Hit Range](#area-damage)  
-[Attack Range](#attack-range)  
-[Default Damage](#default-damage)  
-[Hit Range](#hit-range)  
+* [Damage](#damage-1)  
+* [Area Damage Percent](#area-damage-percent)  
+* [Area Hit Range](#area-damage)  
+* [Attack Range](#attack-range)  
+* [Default Damage](#default-damage)  
+* [Hit Range](#hit-range))  
 
 **[Speed](#speed)**  
-[Speed](#speed-1)  
+* [Speed](#speed-1)  
 
 **[Temperature](#temperature)**  
-[Maximum Temperature](#maximum-temperature)  
-[Minimum Temperature](#minimum-temperature)  
-[Overheat Temperature](#overheat-temperature)  
-[Summer Insulation](#summer-insulation)  
-[Temperature Hurt Rate](#temperature-hurt-rate)  
-[Winter Insulation](#winter-insulation)  
+* [Maximum Temperature](#maximum-temperature)  
+* [Minimum Temperature](#minimum-temperature)  
+* [Overheat Temperature](#overheat-temperature)  
+* [Summer Insulation](#summer-insulation)  
+* [Temperature Hurt Rate](#temperature-hurt-rate)  
+* [Winter Insulation](#winter-insulation)  
 
 **[Tags](#tags)**  
 
