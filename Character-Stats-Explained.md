@@ -182,4 +182,4 @@ This value is set in data/scripts/modtuning.lua as TEMPERATURE_HURT_RATE.
 #### Winter Insulation
 Winter Insulation defines the character's resistance to cooling down during winter.  
 It is defined in the game's temperature component as inherentinsulation, and modified through inst.components.temperature.inherentinsulation = amount.  
-This value is set in data/scripts/modtuning.lua as WINTEr_INSULATION.  
+This value is set in data/scripts/modtuning.lua as WINTER_INSULATION.  
