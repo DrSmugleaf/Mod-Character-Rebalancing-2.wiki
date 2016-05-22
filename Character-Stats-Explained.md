@@ -77,6 +77,7 @@ It is defined in the game's hunger component as max, and modified through inst.c
 This value is set in data/scripts/modtuning.lua as HUNGER.  
 
 * #### Diet
+The character's diet is defined through two table values: caneat and preferseating.  
 **Can Eat** defines the food types the character will attempt to eat but refuse after the animation. Default is { FOODGROUP.OMNI }.  
 It is defined in the game's eater component as caneat, and modified through inst.components.eater:SetDiet(caneat, preferseating).  
 This value is set in data/scripts/modtuning.lua as CAN_EAT.  
@@ -156,7 +157,7 @@ It is defined in the game's combat component as areahitrange, and modified throu
 This value is set in data/scripts/modtuning.lua as AREA_HIT_RANGE.  
 
 * #### Attack Range
-Attack Range is defined through two equal values, attackrange and hitrange.  
+The character's attack range is defined through two equal values, attackrange and hitrange.  
 **Attack Range** defines the distance the character can attack from.  
 Default is 3.
 It is defined in the game's combat component as attackrange, and modified through inst.components.combat:SetRange(attackrange, hitrange).  
