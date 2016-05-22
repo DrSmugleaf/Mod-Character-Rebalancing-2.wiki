@@ -90,34 +90,96 @@ This value is set in data/scripts/modtuning.lua as FIRE_DAMAGE_SCALE.
 #### Ghost Drain Multiplier
 Ghost Drain Multiplier defines the multiplier applied to the sanity drain of the character caused by nearby ghosts.  
 It is defined in the game's sanity component as ghost_drain_mult, and modified through inst.components.sanity.ghost_drain_mult = amount.  
-This value is set in data/scripts/modtuning.lua as GHOST_DRAIN_MULT.
+This value is set in data/scripts/modtuning.lua as GHOST_DRAIN_MULT.  
 
 #### Health
 Health defines the maximum amount of health the character has.  
 It is defined in the game's health component as maxhealth, and modified through inst.components.health:SetMaxHealth(amount).  
 This value is set in data/scripts/modtuning.lua as HEALTH.  
 
+#### Hit Range
+
+#### Hunger Hurt Rate
+Hunger Hurt Rate defines the rate at which the character's health will deplete when hungry, as a multiplier.  
+It is defined in the game's hunger component as hurtrate, and modified through inst.components.hunger:SetKillRate(amount).  
+This value is set in data/scripts/modtuning.lua as HUNGER_HURT_RATE.  
+
+#### Hunger Rate
+Hunger rate defines the rate at which the character's hunger depletes, as a multiplier.  
+It is defined in the game's hunger component as hungerrate, and modified through inst.components.hunger:SetRate(amount).  
+This value is set in data/scripts/modtuning.lua as HUNGER_RATE.  
+
 #### Hunger
 Hunger defines the maximum amount of hunger the character has. It decreases over time and can be restored with food.  
 It is defined in the game's hunger component as max, and modified through inst.components.hunger:SetMax(amount).  
 This value is set in data/scripts/modtuning.lua as HUNGER.  
-
-#### Sanity
-Sanity defines the maximum amount of sanity the character has. It decreases over time, in the darkness, near monsters and when using magic weapons among other things.  
-It is defined in the game's sanity component as max, and modified through inst.components.sanity:SetMax(amount).
-This value is set in data/scripts/modtuning.lua as SANITY.  
-
-#### Player Damage Absorption
-Player Damage Absorption defines the amount of damage mitigated from incoming damage dealt by players.  
-It is defined in the game's health component as playerabsorb, and modified through inst.components.health:SetAbsorptionAmountFromPlayer(amount).  
-This value is set in data/scripts/modtuning.lua as PLAYER_ABSORB.  
 
 #### Ignores Spoilage
 Ignores Spoilage defines if a character ignores the penalties from a food item being stale or spoiled.  
 It is defined in the game's eater component as ignoresspoilage, and modified through inst.components.eater.ignoresspoilage = true/false.  
 This value is set in data/scripts/modtuning.lua as IGNORES_SPOILAGE.  
 
+#### Maximum Temperature
+Maximum Temperature defines the maximum temperature the character can reach.  
+It is defined in the game's temperature component as maxtemp, and modified through inst.components.temperature.maxtemp = amount.  
+This value is set in data/scripts/modtuning.lua as MAX_TEMP.  
+
+#### Minimum Temperature
+Minimum Temperature defines the minimum temperature the character can reach.  
+It is defined in the game's temperature component as mintemp, and modified through inst.components.temperature.mintemp = amount.  
+This value is set in data/scripts/modtuning.lua as MIN_TEMP.  
+
+#### Negative Aura Multiplier
+Negative Aura Multiplier defines the rate at which nearby negative sanity sources will drain the character's sanity, as a multiplier.  
+It is defined in the game's sanity component as neg_aura_mult, and modified through inst.components.sanity.neg_aura_mult = amount.  
+This value is set in data/scripts/modtuning.lua as NEG_AURA_MULT.  
+
+#### Night Drain Multiplier
+Night Drain Multiplier defines the rate at which the character's sanity will deplete during the night, as a multiplier.  
+It is defined in the game's sanity component as night_drain_mult, and modified through inst.components.sanity.night_drain_mult = amount.  
+This value is set in data/scripts/modtuning.lua as NIGHT_DRAIN_MULT.  
+
+#### Overheat Temperature
+Overheat Temperature defines the temperature at which the character will overheat.  
+It is defined in the game's temperature component as overheattemp, and modified through inst.components.temperature.overheattemp = amount.  
+This value is set in data/scripts/modtuning.lua as OVERHEAT_TEMP.  
+
+#### Player Damage Absorption
+Player Damage Absorption defines the amount of damage mitigated from incoming damage dealt by players.  
+It is defined in the game's health component as playerabsorb, and modified through inst.components.health:SetAbsorptionAmountFromPlayer(amount).  
+This value is set in data/scripts/modtuning.lua as PLAYER_ABSORB.  
+
+#### Prefers Eating
+Prefers Eating defines the food types the character will be able to eat.  
+It is defined in the game's eater component as preferseating, and modified through inst.components.eater:SetDiet(caneat, preferseating).  
+This value is set in data/scripts/modtuning.lua as PREFERS_EATING.  
+
+#### Sanity
+Sanity defines the maximum amount of sanity the character has. It decreases over time, in the darkness, near monsters and when using magic weapons among other things.  
+It is defined in the game's sanity component as max, and modified through inst.components.sanity:SetMax(amount).
+This value is set in data/scripts/modtuning.lua as SANITY.  
+
+#### Speed
+Speed defines how fast a character moves, as a multiplier.  
+It is defined in the game's locomotor component as walkspeed and runspeed, and modified through inst.components.locomotor.walkspeed and inst.components.locomotor.runspeed.  
+These values are set in data/scripts/modtuning.lua as WALK_SPEED and RUN_SPEED.  
+
 #### Strong Stomach
 Strong Stomach defines if a food item will decrease health or sanity from the player when eaten.  
 It is defined in the game's eater component as strongstomach, and modified through inst.components.eater.strongstomach = true/false.  
 This value is set in data/scripts/modtuning.lua as STRONG_STOMACH.  
+
+#### Summer Insulation
+Summer Insulation defines the character's resistance to heating up during summer.  
+It is defined in the game's temperature component as inherentsummerinsulation, and modified through inst.components.temperature.inherentsummerinsulation = amount.  
+This value is set in data/scripts/modtuning.lua as SUMMER_INSULATION.  
+
+#### Temperature Hurt Rate
+Temperature Hurt Rate defines the rate at which the character's health will be depleted when freezing or overheating, as a multiplier.  
+It is defined in the game's temperature component as hurtrate, and modified through inst.components.temperature.hurtrate = amount.  
+This value is set in data/scripts/modtuning.lua as TEMPERATURE_HURT_RATE.  
+
+#### Winter Insulation
+Winter Insulation defines the character's resistance to cooling down during winter.  
+It is defined in the game's temperature component as inherentinsulation, and modified through inst.components.temperature.inherentinsulation = amount.  
+This value is set in data/scripts/modtuning.lua as WINTEr_INSULATION.  
