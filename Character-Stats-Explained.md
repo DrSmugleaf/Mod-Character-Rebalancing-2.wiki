@@ -208,5 +208,5 @@ This value is set in data/scripts/modtuning.lua as WINTER_INSULATION.
 
 
 ## Tags
-**Tags** are attributes attached to characters. An example is the insomniac tag.  
+* **Tags** are attributes attached to characters. An example is the insomniac tag.  
 They are defined using inst:AddTag("tag").  
