@@ -28,7 +28,6 @@
 [Damage](#damage-1)  
 [Area Damage Percent](#area-damage-percent)  
 [Area Hit Range](#area-damage)  
-[Attack Period](#attack-period)  
 [Attack Range](#attack-range)  
 [Default Damage](#default-damage)  
 [Hit Range](#hit-range)  
@@ -159,8 +158,6 @@ This value is set in data/scripts/modtuning.lua as AREA_HIT_DAMAGE_PERCENT.
 Area Hit Range defines the area the area damage will be dealt in. Default is nil.  
 It is defined in the game's combat component as areahitrange, and modified through inst.components.combat:SetAreaDamage(areahitrange, areahitdamagepercent).  
 This value is set in data/scripts/modtuning.lua as AREA_HIT_RANGE.  
-
-#### Attack Period
 
 #### Attack Range
 
