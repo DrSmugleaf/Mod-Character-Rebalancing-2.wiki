@@ -1,37 +1,49 @@
 **Mod Character Rebalancing 2** modifies a set of character stats. The list is below.
 
 ## Index
+**[Health](#health)**  
+[Health](#health-1)  
+[Damage Absorption](#damage-absorption)  
+[Player Damage Absorption](#player-damage-absorption)  
+[Fire Damage Scale](#fire-damage-scale)  
+
+**[Hunger](#hunger)**  
+[Hunger](#hunger-1)  
+[Can Eat](#can-eat)  
+[Ignores Spoilage](#ignores-spoilage)  
+[Hunger Hurt Rate](#hunger-hurt-rate)  
+[Hunger Rate](#hunger-rate)  
+[Prefers Eating](#prefers-eating)  
+[Strong Stomach](#strong-stomach)  
+
+**[Sanity](#sanity)**  
+[Sanity](#sanity-1)  
+[Dapperness Multiplier](#dapperness-multiplier)  
+[Dapperness](#dapperness)  
+[Ghost Drain Multiplier](#ghost-drain-multiplier)  
+[Negative Aura Multiplier](#negative-aura-multiplier)  
+[Night Drain Multiplier](#night-drain-multiplier)  
+
+**[Damage](#damage)**  
+[Damage](#damage-1)  
 [Area Damage Percent](#area-damage-percent)  
 [Area Hit Range](#area-damage)  
 [Attack Period](#attack-period)  
 [Attack Range](#attack-range)  
-[Can Eat](#can-eat)  
-[Damage Absorption](#damage-absorption)  
-[Damage](#damage)  
-[Dapperness Multiplier](#dapperness-multiplier)  
-[Dapperness](#dapperness)  
 [Default Damage](#default-damage)  
-[Fire Damage Scale](#fire-damage-scale)  
-[Ghost Drain Multiplier](#ghost-drain-multiplier)  
-[Health](#health)  
 [Hit Range](#hit-range)  
-[Hunger Hurt Rate](#hunger-hurt-rate)  
-[Hunger Rate](#hunger-rate)  
-[Hunger](#hunger)  
-[Ignores Spoilage](#ignores-spoilage)  
+
+**[Speed](#speed)**  
+[Speed](#speed-1)  
+
+**[Temperature](#temperature)**  
 [Maximum Temperature](#maximum-temperature)  
 [Minimum Temperature](#minimum-temperature)  
-[Negative Aura Multiplier](#negative-aura-multiplier)  
-[Night Drain Multiplier](#night-drain-multiplier)  
 [Overheat Temperature](#overheat-temperature)  
-[Player Damage Absorption](#player-damage-absorption)  
-[Prefers Eating](#prefers-eating)  
-[Sanity](#sanity)  
-[Speed](#speed)  
-[Strong Stomach](#strong-stomach)  
 [Summer Insulation](#summer-insulation)  
 [Temperature Hurt Rate](#temperature-hurt-rate)  
 [Winter Insulation](#winter-insulation)  
+
 [Tags](#tags)  
 
 # Stats
