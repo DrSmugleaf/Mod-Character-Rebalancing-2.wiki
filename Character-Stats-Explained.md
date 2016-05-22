@@ -89,7 +89,7 @@ It is defined in the game's eater component as preferseating, and modified throu
 This value is set in data/scripts/modtuning.lua as PREFERS_EATING.  
 
 #### Ignores Spoilage
-Ignores Spoilage defines if a character ignores the penalties from a food item being stale or spoiled. Default is false.  
+Ignores Spoilage defines if the character ignores the penalties from a food item being stale or spoiled. Default is false.  
 It is defined in the game's eater component as ignoresspoilage, and modified through inst.components.eater.ignoresspoilage = true/false.  
 This value is set in data/scripts/modtuning.lua as IGNORES_SPOILAGE.  
 
@@ -122,7 +122,7 @@ It is defined in the game's sanity component as dapperness_mult, and modified th
 This value is set in data/scripts/modtuning.lua as DAPPERNESS_MULT.  
 
 #### Dapperness
-Dapperness defines the amount of passive sanity regeneration/drain a character has.  
+Dapperness defines the amount of passive sanity regeneration/drain the character has.  
 It is defined in the game's sanity component as dapperness, and modified through inst.components.sanity.dapperness = amount.  
 This value is set in data/scripts/modtuning.lua as DAPPERNESS.  
 
@@ -162,7 +162,7 @@ This value is set in data/scripts/modtuning.lua as AREA_HIT_RANGE.
 #### Attack Range
 
 #### Default Damage
-Default Damage defines the amount of extra damage a character will deal with their bare fists, when not using any weapon. Default is 0.  
+Default Damage defines the amount of extra damage the character will deal with their bare fists, when not using any weapon. Default is 0.  
 It is defined in the game's combat component as defaultdamage, and modified through inst.components.combat.defaultdamage = amount.  
 This value is set in data/scripts/modtuning.lua as DEFAULT_DAMAGE.  
 
@@ -172,7 +172,7 @@ This value is set in data/scripts/modtuning.lua as DEFAULT_DAMAGE.
 ## Speed
 
 #### Speed
-Speed defines how fast a character moves, as a multiplier.  
+Speed defines how fast the character moves, as a multiplier.  
 It is defined in the game's locomotor component as walkspeed and runspeed, and modified through inst.components.locomotor.walkspeed and inst.components.locomotor.runspeed.  
 These values are set in data/scripts/modtuning.lua as WALK_SPEED and RUN_SPEED.  
 
