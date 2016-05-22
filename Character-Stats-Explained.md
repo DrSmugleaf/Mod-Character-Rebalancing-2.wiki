@@ -29,7 +29,7 @@
 * [Area Hit Range](#area-damage)  
 * [Attack Range](#attack-range)  
 * [Default Damage](#default-damage)  
-* [Hit Range](#hit-range))  
+* [Hit Range](#hit-range)  
 
 **[Speed](#speed)**  
 * [Speed](#speed-1)  
