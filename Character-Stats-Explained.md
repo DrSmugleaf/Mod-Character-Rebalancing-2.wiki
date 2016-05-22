@@ -157,6 +157,15 @@ It is defined in the game's combat component as areahitrange, and modified throu
 This value is set in data/scripts/modtuning.lua as AREA_HIT_RANGE.  
 
 * #### Attack Range
+Attack Range is defined through two equal values, attackrange and hitrange.  
+**Attack Range** defines the distance the character can attack from.  
+Default is 3.
+It is defined in the game's combat component as attackrange, and modified through inst.components.combat:SetRange(attackrange, hitrange).  
+This value is set in data/scripts/modtuning.lua.  
+**Hit Range** defines the distance the character can hit from.  
+Default is 3.  
+It is defined in the game's combat component as hitrange, and modified through inst.components.combat:SetRange(attackrange, hitrange).  
+This value is set in data/scripts/modtuning.lua.  
 
 * #### Default Damage
 **Default Damage** defines the amount of extra damage the character will deal with their bare fists, when not using any weapon. Default is 0.  
