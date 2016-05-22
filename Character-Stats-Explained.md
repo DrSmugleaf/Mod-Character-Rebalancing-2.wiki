@@ -9,11 +9,10 @@
 
 **[Hunger](#hunger)**  
 [Hunger](#hunger-1)  
-[Can Eat](#can-eat)  
+[Diet](#diet)  
 [Ignores Spoilage](#ignores-spoilage)  
 [Hunger Hurt Rate](#hunger-hurt-rate)  
 [Hunger Rate](#hunger-rate)  
-[Prefers Eating](#prefers-eating)  
 [Strong Stomach](#strong-stomach)  
 
 **[Sanity](#sanity)**  
