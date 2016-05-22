@@ -168,7 +168,6 @@ This value is set in data/scripts/modtuning.lua as DEFAULT_DAMAGE.
 
 ## Speed
 
-* #### Speed
 **Speed** defines how fast the character moves, as a multiplier.  
 It is defined in the game's locomotor component as walkspeed and runspeed, and modified through inst.components.locomotor.walkspeed and inst.components.locomotor.runspeed.  
 These values are set in data/scripts/modtuning.lua as WALK_SPEED and RUN_SPEED.  
