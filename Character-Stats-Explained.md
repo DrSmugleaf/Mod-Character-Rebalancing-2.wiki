@@ -46,6 +46,7 @@
 
 **[Tags](#tags)**  
 
+
 # Stats
 
 ## Health
@@ -69,6 +70,7 @@ This value is set in data/scripts/modtuning.lua as PLAYER_ABSORB.
 Fire Hurt Rate defines the multiplier applied to the fire damage you take. Default is 1.  
 It is defined in the game's health component as fire_damage_scale, and modified through inst.components.health.fire_damage_scale = amount.  
 This value is set in data/scripts/modtuning.lua as FIRE_HURT_RATE.  
+
 
 ## Hunger
 
@@ -107,6 +109,7 @@ Strong Stomach defines if a food item will decrease health or sanity from the pl
 It is defined in the game's eater component as strongstomach, and modified through inst.components.eater.strongstomach = true/false.  
 This value is set in data/scripts/modtuning.lua as STRONG_STOMACH.  
 
+
 ## Sanity
 
 #### Sanity
@@ -139,27 +142,35 @@ Night Drain Multiplier defines the rate at which the character's sanity will dep
 It is defined in the game's sanity component as night_drain_mult, and modified through inst.components.sanity.night_drain_mult = amount.  
 This value is set in data/scripts/modtuning.lua as NIGHT_DRAIN_MULT.  
 
+
 ## Damage
 
 #### Damage
-Damage defines the amount of damage the character deals, set as a multiplier.  
+Damage defines the amount of damage the character deals, set as a multiplier. Default is 1.  
 It is defined in the game's combat component as damagemultiplier, and modified through inst.components.combat.damagemultiplier = amount.  
 This value is set in data/scripts/modtuning.lua as DAMAGE.  
 
 #### Area Damage Percent
-Area Damage Percent defines the amount of damage dealt over an area on hit.  
+Area Damage Percent defines the amount of damage dealt over an area on hit. Default is nil.  
 It is defined in the game's combat component as areahitdamagepercent, and modified through inst.components.combat:SetAreaDamage(areahitrange, areahitdamagepercent).  
 This value is set in data/scripts/modtuning.lua as AREA_HIT_DAMAGE_PERCENT.  
 
 #### Area Hit Range
-Area Hit Range defines the area the area damage will be dealt in.  
+Area Hit Range defines the area the area damage will be dealt in. Default is nil.  
 It is defined in the game's combat component as areahitrange, and modified through inst.components.combat:SetAreaDamage(areahitrange, areahitdamagepercent).  
 This value is set in data/scripts/modtuning.lua as AREA_HIT_RANGE.  
 
+#### Attack Period
+
+#### Attack Range
+
 #### Default Damage
-Default Damage defines the amount of extra damage a character will deal with their bare fists, when not using any weapon.  
+Default Damage defines the amount of extra damage a character will deal with their bare fists, when not using any weapon. Default is 0.  
 It is defined in the game's combat component as defaultdamage, and modified through inst.components.combat.defaultdamage = amount.  
 This value is set in data/scripts/modtuning.lua as DEFAULT_DAMAGE.  
+
+#### Hit Range
+
 
 ## Speed
 
@@ -167,6 +178,7 @@ This value is set in data/scripts/modtuning.lua as DEFAULT_DAMAGE.
 Speed defines how fast a character moves, as a multiplier.  
 It is defined in the game's locomotor component as walkspeed and runspeed, and modified through inst.components.locomotor.walkspeed and inst.components.locomotor.runspeed.  
 These values are set in data/scripts/modtuning.lua as WALK_SPEED and RUN_SPEED.  
+
 
 ## Temperature
 
@@ -200,13 +212,6 @@ Winter Insulation defines the character's resistance to cooling down during wint
 It is defined in the game's temperature component as inherentinsulation, and modified through inst.components.temperature.inherentinsulation = amount.  
 This value is set in data/scripts/modtuning.lua as WINTER_INSULATION.  
 
-
-
-#### Attack Period
-
-#### Attack Range
-
-#### Hit Range
 
 ## Tags
 Tags are attributes attached to characters. An example is the insomniac tag.  
