@@ -44,7 +44,7 @@
 [Temperature Hurt Rate](#temperature-hurt-rate)  
 [Winter Insulation](#winter-insulation)  
 
-[Tags](#tags)  
+**[Tags](#tags)**  
 
 # Stats
 
@@ -207,3 +207,7 @@ This value is set in data/scripts/modtuning.lua as WINTER_INSULATION.
 #### Attack Range
 
 #### Hit Range
+
+## Tags
+Tags are attributes attached to characters. An example is the insomniac tag.  
+They are defined using inst:AddTag("tag").  
